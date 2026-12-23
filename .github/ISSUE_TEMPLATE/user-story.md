@@ -1,3 +1,12 @@
+---
+name: User Story
+about: Template for creating user stories
+title: ''
+labels: enhancement
+assignees: ''
+
+---
+
 **As a** [role]  
  **I need** [function]  
  **So that** [benefit]  
